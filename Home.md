@@ -1,12 +1,16 @@
-# Welcome to the alexinator wiki!
+# Willkommen zum Alexinator wiki!
 
-This Skill will read your  mind, with the help of [Akinator](http://de.akinator.com) a KI witch is trained to guess People just by asking a few questions.
+Dieser Skill soll mithilfe von [Akinator](http://de.akinator.com) die Person erraten, an die der Spieler gedacht hat. 
 
-## Why is this repository helpful for you
+## Was kann man aus diesem Repository lernen
 
-- You can take it as an Example how does a Alexa-App work
-- How to communicate with an external API
+- Alexa-Skill ohne [AWS](https://aws.amazon.com)
+- Wie eine Alexa-Skill mit einer externen API kommuniziert
+- Wie mit Alexa Asynchrone Nachrichten ausgetauscht werden können
+- Ein Template für einen normalen Alexa-Skill
 
-## How is this App build
+## Wie ist dieser Skill aufgebaut
 
-This Alexa skill Runs with an node express server.
+Dieser Alexa-Skill läuft mit einem node express Server
+
+Außerdem wird das Framework [Alexa-app](https://github.com/alexa-js/alexa-app#session) verwendet
